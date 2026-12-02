@@ -58,7 +58,7 @@ Homepage content conventions (`about.md`):
 - News is an HTML grid: pairs of `<div class="d">MM/YYYY</div><div class="t">text</div>`. The first 12 pairs are visible; the rest sit inside `<div class="hidden-items">` and are revealed by the "Show all N updates" button (update N in both `data-more-label` and the button text when adding items).
 - Reviewer lists are `.chips` (`<a>` or `<span>` per venue).
 
-`_pages/publications.md` keeps its hand-written `.pub-card` list and Cite modal; its styles also live in `split.css`. The CV page (`_pages/cv.md`) still exists but is no longer linked from navigation.
+`_pages/publications.md` keeps its hand-written `.pub-card` list and Cite modal; its styles also live in `split.css`. Cards are grouped under `.pub-year-group` headings: a **Preprints** group first (arXiv-only papers, newest first), then one group per year. When a preprint is accepted, move its card into the year group and update the venue/BibTeX. The CV page (`_pages/cv.md`) still exists but is no longer linked from navigation.
 
 ## Publication Front Matter
 

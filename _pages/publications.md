@@ -21,6 +21,116 @@ author_profile: false
 
 <div class="pub-list">
 
+  <!-- ===== Preprints ===== -->
+  <div class="pub-year-group">
+    <h2 class="pub-year">Preprints</h2>
+
+    <div class="pub-card" id="vtt">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_VTT.jpg" alt="VTT dataset figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">VTT: Reading Vehicle Size and Powertrain Type from Motion Trajectory Across Unseen Car Models</p>
+        <p class="pub-authors">Y. Wang, Y. Guo, J. Yang, <strong class="me">C. Wei</strong>, S. Chen, A. Alhuraish, Y. Wang, M. Ban, J. Sun, and H. Zhou</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2611.22109, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2611.22109" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-vtt')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-vtt" class="bib-data">@article{wang2026vtt,
+  title={VTT: Reading Vehicle Size and Powertrain Type from Motion Trajectory Across Unseen Car Models},
+  author={Wang, Yuhang and Guo, Yuechen and Yang, Jingxin and Wei, Chuheng and Chen, Suyang and Alhuraish, Abdulaziz and Wang, Yiyi and Ban, Mingyang and Sun, Jingran and Zhou, Hao},
+  journal={arXiv preprint arXiv:2611.22109},
+  year={2026}
+}</div>
+
+    <div class="pub-card" id="cantraj">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_CANTraj.jpg" alt="CANTraj drive distribution figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">CANTraj: Recovering Vehicle Trajectories from CAN Signals in Naturalistic Driving</p>
+        <p class="pub-authors">Y. Wang, J. Yang, <strong class="me">C. Wei</strong>, S. Chen, H. Chi, and H. Zhou</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2611.18442, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2611.18442" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-cantraj')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-cantraj" class="bib-data">@article{wang2026cantraj,
+  title={CANTraj: Recovering Vehicle Trajectories from CAN Signals in Naturalistic Driving},
+  author={Wang, Yuhang and Yang, Jingxin and Wei, Chuheng and Chen, Suyang and Chi, Haozhuang and Zhou, Hao},
+  journal={arXiv preprint arXiv:2611.18442},
+  year={2026}
+}</div>
+
+    <div class="pub-card">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_InterSim.jpg" alt="InterSim figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">InterSim: Innovative Intersection Digital Twins for Human-in-the-Loop Driving Simulation</p>
+        <p class="pub-authors">L. Jiang, <strong class="me">C. Wei</strong>, Y. Li, S. Wang, Y. Zhou, H. Yun, X. Liao, B. Pitts, and Z. Wang</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2611.05968, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2611.05968" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-intersim')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-intersim" class="bib-data">@article{jiang2026intersim,
+  title={InterSim: Innovative Intersection Digital Twins for Human-in-the-Loop Driving Simulation},
+  author={Jiang, Luyang and Wei, Chuheng and Li, Yaguang and Wang, Shaoqi and Zhou, Yupeng and Yun, Hyunsoo and Liao, Xishun and Pitts, Brandon and Wang, Ziran},
+  journal={arXiv preprint arXiv:2611.05968},
+  year={2026}
+}</div>
+
+    <div class="pub-card" id="tridrive">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_TriDrive.jpg" alt="TriDrive figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">TriDrive: Joint Driver, Vehicle, and Road Modeling for Forecasting and Driver Monitoring</p>
+        <p class="pub-authors">Y. Wang, J. Yang, <strong class="me">C. Wei</strong>, Y. Guo, J. Xu, Z. Han, and H. Zhou</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2609.33000, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2609.33000" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-tridrive')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-tridrive" class="bib-data">@article{wang2026tridrive,
+  title={TriDrive: Joint Driver, Vehicle, and Road Modeling for Forecasting and Driver Monitoring},
+  author={Wang, Yuhang and Yang, Jingxin and Wei, Chuheng and Guo, Yuechen and Xu, Jinghan and Han, Zhao and Zhou, Hao},
+  journal={arXiv preprint arXiv:2609.33000},
+  year={2026}
+}</div>
+
+    <div class="pub-card" id="vista-dz">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_VISTADZ.jpg" alt="VISTA-DZ figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, Z. Qin, Z. Wang, and G. Wu</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2606.29548, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2606.29548" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-vistadz')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-vistadz" class="bib-data">@article{wei2026vistadz,
+  title={VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction},
+  author={Wei, Chuheng and Qin, Ziye and Wang, Ziran and Wu, Guoyuan},
+  journal={arXiv preprint arXiv:2606.29548},
+  year={2026}
+}</div>
+  </div>
+
   <!-- ===== 2027 ===== -->
   <div class="pub-year-group">
     <h2 class="pub-year">2027</h2>
@@ -117,48 +227,6 @@ author_profile: false
 
     <div class="pub-card">
       <div class="pub-img-wrap">
-        <img src="/images/pub_2026_InterSim.jpg" alt="InterSim figure">
-      </div>
-      <div class="pub-info">
-        <p class="pub-title">InterSim: Innovative Intersection Digital Twins for Human-in-the-Loop Driving Simulation</p>
-        <p class="pub-authors">L. Jiang, <strong class="me">C. Wei</strong>, Y. Li, S. Wang, Y. Zhou, H. Yun, X. Liao, B. Pitts, and Z. Wang</p>
-        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2611.05968, 2026</p>
-        <div class="pub-links">
-          <a class="pub-btn" href="https://arxiv.org/abs/2611.05968" target="_blank">arXiv</a>
-          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-intersim')">Cite</button>
-        </div>
-      </div>
-    </div>
-    <div id="bib-2026-intersim" class="bib-data">@article{jiang2026intersim,
-  title={InterSim: Innovative Intersection Digital Twins for Human-in-the-Loop Driving Simulation},
-  author={Jiang, Luyang and Wei, Chuheng and Li, Yaguang and Wang, Shaoqi and Zhou, Yupeng and Yun, Hyunsoo and Liao, Xishun and Pitts, Brandon and Wang, Ziran},
-  journal={arXiv preprint arXiv:2611.05968},
-  year={2026}
-}</div>
-
-    <div class="pub-card" id="tridrive">
-      <div class="pub-img-wrap">
-        <img src="/images/pub_2026_TriDrive.jpg" alt="TriDrive figure">
-      </div>
-      <div class="pub-info">
-        <p class="pub-title">TriDrive: Joint Driver, Vehicle, and Road Modeling for Forecasting and Driver Monitoring</p>
-        <p class="pub-authors">Y. Wang, J. Yang, <strong class="me">C. Wei</strong>, Y. Guo, J. Xu, Z. Han, and H. Zhou</p>
-        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2609.33000, 2026</p>
-        <div class="pub-links">
-          <a class="pub-btn" href="https://arxiv.org/abs/2609.33000" target="_blank">arXiv</a>
-          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-tridrive')">Cite</button>
-        </div>
-      </div>
-    </div>
-    <div id="bib-2026-tridrive" class="bib-data">@article{wang2026tridrive,
-  title={TriDrive: Joint Driver, Vehicle, and Road Modeling for Forecasting and Driver Monitoring},
-  author={Wang, Yuhang and Yang, Jingxin and Wei, Chuheng and Guo, Yuechen and Xu, Jinghan and Han, Zhao and Zhou, Hao},
-  journal={arXiv preprint arXiv:2609.33000},
-  year={2026}
-}</div>
-
-    <div class="pub-card">
-      <div class="pub-img-wrap">
         <img src="/images/pub_2026_FSP_ITSC.jpg" alt="Freight Signal Priority architecture figure">
       </div>
       <div class="pub-info">
@@ -177,27 +245,6 @@ author_profile: false
   booktitle={2026 IEEE 29th International Conference on Intelligent Transportation Systems (ITSC)},
   year={2026},
   publisher={IEEE}
-}</div>
-
-    <div class="pub-card" id="vista-dz">
-      <div class="pub-img-wrap">
-        <img src="/images/pub_2026_VISTADZ.jpg" alt="VISTA-DZ figure">
-      </div>
-      <div class="pub-info">
-        <p class="pub-title">VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction</p>
-        <p class="pub-authors"><strong class="me">C. Wei</strong>, Z. Qin, Z. Wang, and G. Wu</p>
-        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2606.29548, 2026</p>
-        <div class="pub-links">
-          <a class="pub-btn" href="https://arxiv.org/abs/2606.29548" target="_blank">arXiv</a>
-          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-vistadz')">Cite</button>
-        </div>
-      </div>
-    </div>
-    <div id="bib-2026-vistadz" class="bib-data">@article{wei2026vistadz,
-  title={VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction},
-  author={Wei, Chuheng and Qin, Ziye and Wang, Ziran and Wu, Guoyuan},
-  journal={arXiv preprint arXiv:2606.29548},
-  year={2026}
 }</div>
 
     <div class="pub-card" id="survey">
