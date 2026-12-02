@@ -88,6 +88,27 @@ author_profile: false
   booktitle={IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), WAM-AD Workshop},
   year={2027}
 }</div>
+
+    <div class="pub-card" id="gs-survey">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2027_GS_Survey.jpg" alt="Gaussian Splatting survey figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">3D and 4D Gaussian Splatting in Autonomous Driving: A Survey and Evaluation Framework</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, Y. Li, L. Jiang, S. S. Ahmadi, S.-Y. Park, J. Peng, Z. Yang, J. Zhang, G. Wu, and Z. Wang</p>
+        <p class="pub-venue"><em>IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)</em>, UrbanState Workshop, 2027</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="/files/Gaussian_Splatting_Survey.pdf" target="_blank">PDF</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2027-gs')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2027-gs" class="bib-data">@inproceedings{wei2027gaussian,
+  title={3D and 4D Gaussian Splatting in Autonomous Driving: A Survey and Evaluation Framework},
+  author={Wei, Chuheng and Li, Yaguang and Jiang, Luyang and Ahmadi, Shokouh Shalil and Park, Sung-Yeon and Peng, Juntong and Yang, Zichong and Zhang, Jiaru and Wu, Guoyuan and Wang, Ziran},
+  booktitle={IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), UrbanState Workshop},
+  year={2027}
+}</div>
   </div>
 
   <!-- ===== 2026 ===== -->
@@ -253,6 +274,29 @@ author_profile: false
   <div class="pub-year-group">
     <h2 class="pub-year">2025</h2>
 
+    <div class="pub-card" id="hier-vru">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2025_HierVRU.jpg" alt="Roadside VRU detection figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">Hierarchical Multi-Modal Fusion for Roadside VRU Detection: Method Complementarity Under Sparse Label Constraints</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, Z. Zhang, H. Liu, G. Wu, and M. J. Barth</p>
+        <p class="pub-venue"><em>Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)</em>, 2025</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="/files/Hierarchical_VRU_Fusion.pdf" target="_blank">PDF</a>
+          <a class="pub-btn" href="https://doi.org/10.1109/ICCVW69036.2025.00564" target="_blank">IEEE Xplore</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2025-hiervru')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2025-hiervru" class="bib-data">@inproceedings{wei2025hierarchical,
+  title={Hierarchical Multi-Modal Fusion for Roadside VRU Detection: Method Complementarity Under Sparse Label Constraints},
+  author={Wei, Chuheng and Zhang, Ziyan and Liu, Haishan and Wu, Guoyuan and Barth, Matthew J},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)},
+  year={2025},
+  doi={10.1109/ICCVW69036.2025.00564}
+}</div>
+
     <div class="pub-card" id="ekigan">
       <div class="pub-img-wrap">
         <img src="/images/pub_2025_EKIGAN.png" alt="EKI-GAN figure">
@@ -296,6 +340,31 @@ author_profile: false
   year={2025},
   pages={1214-1221},
   doi={10.1109/ITSC60802.2025.11423237}
+}</div>
+
+    <div class="pub-card" id="ral-dz">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2025_RAL_DZ.jpg" alt="Personalized dilemma zone workflow figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">Investigating Personalized Driving Behaviors in Dilemma Zones: Analysis and Prediction of Stop-or-Go Decisions</p>
+        <p class="pub-authors">Z. Qin, S. Li, <strong class="me">C. Wei</strong>, G. Wu, M. J. Barth, A. Abdelraouf, R. Gupta, and K. Han</p>
+        <p class="pub-venue"><em>IEEE Robotics and Automation Letters</em>, vol. 10, no. 10, pp. 10035&ndash;10042, 2025</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://doi.org/10.1109/LRA.2025.3597512" target="_blank">IEEE Xplore</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2025-ral')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2025-ral" class="bib-data">@article{qin2025investigating,
+  title={Investigating Personalized Driving Behaviors in Dilemma Zones: Analysis and Prediction of Stop-or-Go Decisions},
+  author={Qin, Ziye and Li, Siyan and Wei, Chuheng and Wu, Guoyuan and Barth, Matthew J and Abdelraouf, Amr and Gupta, Rohit and Han, Kyungtae},
+  journal={IEEE Robotics and Automation Letters},
+  volume={10},
+  number={10},
+  pages={10035--10042},
+  year={2025},
+  doi={10.1109/LRA.2025.3597512}
 }</div>
 
     <div class="pub-card">
