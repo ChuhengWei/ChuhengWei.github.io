@@ -68,7 +68,6 @@ citation: 'Full citation string with HTML entities for quotes'
 [Download paper here](http://ChuhengWei.github.io/files/paperN.pdf)
 ```
 
-Note: `_pages/cv.md` still contains template placeholder content (GitHub University) — it has not been updated with real CV data.
 
 ## Markdown Generator
 
