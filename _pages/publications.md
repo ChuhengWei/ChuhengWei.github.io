@@ -25,6 +25,27 @@ author_profile: false
   <div class="pub-year-group">
     <h2 class="pub-year">Preprints</h2>
 
+    <div class="pub-card" id="vista-dz">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_VISTADZ.jpg" alt="VISTA-DZ figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, Z. Qin, Z. Wang, and G. Wu</p>
+        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2606.29548, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://arxiv.org/abs/2606.29548" target="_blank">arXiv</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-vistadz')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-vistadz" class="bib-data">@article{wei2026vistadz,
+  title={VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction},
+  author={Wei, Chuheng and Qin, Ziye and Wang, Ziran and Wu, Guoyuan},
+  journal={arXiv preprint arXiv:2606.29548},
+  year={2026}
+}</div>
+
     <div class="pub-card" id="vtt">
       <div class="pub-img-wrap">
         <img src="/images/pub_2026_VTT.jpg" alt="VTT dataset figure">
@@ -109,26 +130,6 @@ author_profile: false
   year={2026}
 }</div>
 
-    <div class="pub-card" id="vista-dz">
-      <div class="pub-img-wrap">
-        <img src="/images/pub_2026_VISTADZ.jpg" alt="VISTA-DZ figure">
-      </div>
-      <div class="pub-info">
-        <p class="pub-title">VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction</p>
-        <p class="pub-authors"><strong class="me">C. Wei</strong>, Z. Qin, Z. Wang, and G. Wu</p>
-        <p class="pub-venue"><em>arXiv preprint</em> arXiv:2606.29548, 2026</p>
-        <div class="pub-links">
-          <a class="pub-btn" href="https://arxiv.org/abs/2606.29548" target="_blank">arXiv</a>
-          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-vistadz')">Cite</button>
-        </div>
-      </div>
-    </div>
-    <div id="bib-2026-vistadz" class="bib-data">@article{wei2026vistadz,
-  title={VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction},
-  author={Wei, Chuheng and Qin, Ziye and Wang, Ziran and Wu, Guoyuan},
-  journal={arXiv preprint arXiv:2606.29548},
-  year={2026}
-}</div>
   </div>
 
   <!-- ===== 2027 ===== -->
