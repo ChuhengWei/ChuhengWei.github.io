@@ -83,8 +83,8 @@ redirect_from:
     <div class="d">11/2026</div><div class="t"><a href="https://ieeexplore.ieee.org/document/11780732" target="_blank">Interviewed</a> by IEEE ITS Magazine</div>
     <div class="d">10/2026</div><div class="t">Started as an Applied Scientist at Amazon Prime Video <img class="nlogo" src="/images/logos/prime-video.svg" alt="Prime Video"></div>
     <div class="d">10/2026</div><div class="t">Two papers accepted by <a href="https://wacv.thecvf.com/" target="_blank">WACV 2027</a>: <a href="https://arxiv.org/abs/2609.01799" target="_blank">Versatile Samples for Trajectory Scoring</a> and <a href="https://arxiv.org/abs/2609.08117" target="_blank">DriveMotion</a></div>
-    <div class="d">06/2026</div><div class="t">Delivered an invited talk at the IV 2026 Interaction Workshop</div>
     <div class="d">07/2026</div><div class="t">Serving as Guest Editor of the <em>Journal of Intelligent &amp; Robotic Systems</em> topical collection on <a href="https://link.springer.com/journal/10846" target="_blank">Embodied Intelligence and Human-Centered Adaptation in Autonomous Systems</a></div>
+    <div class="d">06/2026</div><div class="t">Delivered an invited talk at the IV 2026 Interaction Workshop</div>
     <div class="d">05/2026</div><div class="t">Started as a Postdoctoral Researcher at <a href="https://www.purdue.edu/" target="_blank">Purdue University</a></div>
     <div class="d">05/2026</div><div class="t">One paper accepted by <a href="https://ieee-itsc.org/2026/" target="_blank">ITSC 2026</a></div>
     <div class="d">04/2026</div><div class="t">Successfully defended <a href="https://www.linkedin.com/feed/update/urn:li:activity:7455670716835860480/" target="_blank">PhD dissertation</a> at UC Riverside</div>
