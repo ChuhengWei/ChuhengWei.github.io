@@ -81,7 +81,7 @@ redirect_from:
 <div class="more-wrap" id="news-wrap">
   <div class="news">
     <div class="d">12/2026</div><div class="t">Driver State Monitoring Survey accepted in <a href="https://www.sciencedirect.com/journal/information-fusion" target="_blank">Information Fusion</a> (IF: 17.4)</div>
-    <div class="d">11/2026</div><div class="t"><a href="https://ieeexplore.ieee.org/document/11780732" target="_blank">Interviewed</a> by IEEE ITS Magazine</div>
+    <div class="d">11/2026</div><div class="t"><a href="https://ieeexplore.ieee.org/document/11780732" target="_blank">Interviewed</a> by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5117645" target="_blank">IEEE ITS Magazine</a></div>
     <div class="d">10/2026</div><div class="t">Started as an Applied Scientist at Amazon Prime Video <img class="nlogo" src="/images/logos/prime-video.svg" alt="Prime Video"></div>
     <div class="d">10/2026</div><div class="t">Two papers accepted by <a href="https://wacv.thecvf.com/" target="_blank">WACV 2027</a>: <a href="https://arxiv.org/abs/2609.01799" target="_blank">Versatile Samples for Trajectory Scoring</a> and <a href="https://arxiv.org/abs/2609.08117" target="_blank">DriveMotion</a></div>
     <div class="d">07/2026</div><div class="t">Serving as Guest Editor of the <em>Journal of Intelligent &amp; Robotic Systems</em> topical collection on <a href="https://link.springer.com/journal/10846" target="_blank">Embodied Intelligence and Human-Centered Adaptation in Autonomous Systems</a></div>
