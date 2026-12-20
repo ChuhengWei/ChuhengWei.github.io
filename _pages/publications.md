@@ -200,26 +200,6 @@ author_profile: false
   year={2027}
 }</div>
 
-    <div class="pub-card" id="gs-survey">
-      <div class="pub-img-wrap">
-        <img src="/images/pub_2027_GS_Survey.jpg" alt="Gaussian Splatting survey figure">
-      </div>
-      <div class="pub-info">
-        <p class="pub-title">3D and 4D Gaussian Splatting in Autonomous Driving: A Survey and Evaluation Framework</p>
-        <p class="pub-authors"><strong class="me">C. Wei</strong>, Y. Li, L. Jiang, S. S. Ahmadi, S.-Y. Park, J. Peng, Z. Yang, J. Zhang, G. Wu, and Z. Wang</p>
-        <p class="pub-venue"><em>IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)</em>, UrbanState Workshop, 2027</p>
-        <div class="pub-links">
-          <a class="pub-btn" href="/files/Gaussian_Splatting_Survey.pdf" target="_blank">PDF</a>
-          <button class="pub-btn cite-btn" onclick="showCite('bib-2027-gs')">Cite</button>
-        </div>
-      </div>
-    </div>
-    <div id="bib-2027-gs" class="bib-data">@inproceedings{wei2027gaussian,
-  title={3D and 4D Gaussian Splatting in Autonomous Driving: A Survey and Evaluation Framework},
-  author={Wei, Chuheng and Li, Yaguang and Jiang, Luyang and Ahmadi, Shokouh Shalil and Park, Sung-Yeon and Peng, Juntong and Yang, Zichong and Zhang, Jiaru and Wu, Guoyuan and Wang, Ziran},
-  booktitle={IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), UrbanState Workshop},
-  year={2027}
-}</div>
   </div>
 
   <!-- ===== 2026 ===== -->
