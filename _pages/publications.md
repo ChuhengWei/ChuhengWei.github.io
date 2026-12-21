@@ -206,6 +206,30 @@ author_profile: false
   <div class="pub-year-group">
     <h2 class="pub-year">2026</h2>
 
+    <div class="pub-card" id="dsm-survey">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_DSM.jpg" alt="Driver state monitoring sensing modalities figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">Multimodal Fusion for Driver State Monitoring: A Survey of Sensing, Personalization, and Adaptive Response</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, K. Liang, Z. Qin, M. Saleem, H. Cheng, S. Li, Y. Wang, M. J. Barth, and G. Wu</p>
+        <p class="pub-venue"><em>Information Fusion</em>, art. no. 105088, 2026</p>
+        <div class="pub-links">
+          <a class="pub-btn" href="https://doi.org/10.1016/j.inffus.2026.105088" target="_blank">ScienceDirect</a>
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-dsm')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-dsm" class="bib-data">@article{wei2026multimodal,
+  title={Multimodal Fusion for Driver State Monitoring: A Survey of Sensing, Personalization, and Adaptive Response},
+  author={Wei, Chuheng and Liang, Kexin and Qin, Ziye and Saleem, Mehak and Cheng, Hao and Li, Siyan and Wang, Yuhang and Barth, Matthew J and Wu, Guoyuan},
+  journal={Information Fusion},
+  pages={105088},
+  year={2026},
+  publisher={Elsevier},
+  doi={10.1016/j.inffus.2026.105088}
+}</div>
+
     <div class="pub-card">
       <div class="pub-img-wrap">
         <img src="/images/pub_2026_FSP_ITSC.jpg" alt="Freight Signal Priority architecture figure">

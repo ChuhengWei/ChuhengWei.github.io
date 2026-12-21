@@ -127,6 +127,10 @@ redirect_from:
 <h2>Selected Publications</h2>
 <div class="selpubs">
   <a class="selpub" href="/publications/">
+    <img src="/images/pub_2026_DSM.jpg" alt="Driver state monitoring survey figure">
+    <div class="txt"><div class="t">Multimodal Fusion for Driver State Monitoring: A Survey of Sensing, Personalization, and Adaptive Response</div><div class="a"><b>C. Wei</b>, K. Liang, Z. Qin, M. Saleem, H. Cheng, S. Li, Y. Wang, M. J. Barth, G. Wu</div><div class="v">Information Fusion, 2026</div></div>
+  </a>
+  <a class="selpub" href="/publications/">
     <img src="/images/pub_2026_PIEEE.jpg" alt="Cooperative perception survey figure">
     <div class="txt"><div class="t">Cooperative Perception for Automated Driving: A Survey of Algorithms, Applications, and Future Directions</div><div class="a"><b>C. Wei</b>, G. Wu, M. J. Barth</div><div class="v">Proceedings of the IEEE, vol. 114, no. 4, 2026</div></div>
   </a>
