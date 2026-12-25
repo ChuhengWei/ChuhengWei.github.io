@@ -206,6 +206,27 @@ author_profile: false
   <div class="pub-year-group">
     <h2 class="pub-year">2026</h2>
 
+    <div class="pub-card" id="tsmo-survey">
+      <div class="pub-img-wrap">
+        <img src="/images/pub_2026_TSMO.jpg" alt="TSMO feedback loop figure">
+      </div>
+      <div class="pub-info">
+        <p class="pub-title">Foundation Models for Transportation Systems Management and Operations: A Survey of Paradigms, Tasks, and Deployment Challenges</p>
+        <p class="pub-authors"><strong class="me">C. Wei</strong>, S. Li, Z. Wang, M. J. Barth, and G. Wu</p>
+        <p class="pub-venue"><em>IEEE Intelligent Transportation Systems Magazine</em>, accepted, 2026</p>
+        <div class="pub-links">
+          <button class="pub-btn cite-btn" onclick="showCite('bib-2026-tsmo')">Cite</button>
+        </div>
+      </div>
+    </div>
+    <div id="bib-2026-tsmo" class="bib-data">@article{wei2026foundation,
+  title={Foundation Models for Transportation Systems Management and Operations: A Survey of Paradigms, Tasks, and Deployment Challenges},
+  author={Wei, Chuheng and Li, Siyan and Wang, Ziran and Barth, Matthew J and Wu, Guoyuan},
+  journal={IEEE Intelligent Transportation Systems Magazine},
+  year={2026},
+  note={Accepted}
+}</div>
+
     <div class="pub-card" id="dsm-survey">
       <div class="pub-img-wrap">
         <img src="/images/pub_2026_DSM.jpg" alt="Driver state monitoring sensing modalities figure">
